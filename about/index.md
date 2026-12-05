@@ -1,8 +1,8 @@
 ---
 title: "About"
 source: https://ssarcandy.tw/about/
-date: 2026-12-04
-updated: 2026-12-04
+date: 2026-12-05
+updated: 2026-12-05
 ---
 
 # About
