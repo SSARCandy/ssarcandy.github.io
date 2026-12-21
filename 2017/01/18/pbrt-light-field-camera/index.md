@@ -3,7 +3,7 @@ title: "Light Field Camera"
 source: https://ssarcandy.tw/2017/01/18/pbrt-light-field-camera/
 date: 2017-01-18
 updated: 2026-12-21
-tags: [c++, rendering, python]
+tags: [python, c++, rendering]
 ---
 
 # Light Field Camera
