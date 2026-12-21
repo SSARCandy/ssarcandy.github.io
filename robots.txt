@@ -1,6 +1,4 @@
 User-agent: *
-Disallow: /crypto-portfolio/
-Disallow: /crypto-portfolio
 Allow: /
 
 # SEO-friendly index:
