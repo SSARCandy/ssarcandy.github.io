@@ -1,8 +1,8 @@
 ---
 title: "Projects"
 source: https://ssarcandy.tw/projects/
-date: 2026-12-31
-updated: 2026-12-31
+date: 2027-01-01
+updated: 2027-01-01
 ---
 
 # Projects

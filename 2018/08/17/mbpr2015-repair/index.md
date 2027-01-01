@@ -2,7 +2,7 @@
 title: "Mac 維修小記"
 source: https://ssarcandy.tw/2018/08/17/mbpr2015-repair/
 date: 2018-08-17
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [trashtalk]
 ---
 
