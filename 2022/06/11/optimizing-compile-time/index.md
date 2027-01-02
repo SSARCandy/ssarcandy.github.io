@@ -2,7 +2,7 @@
 title: "Optimizing C++ Compile Time"
 source: https://ssarcandy.tw/2022/06/11/optimizing-compile-time/
 date: 2022-06-11
-updated: 2027-01-01
+updated: 2027-01-02
 tags: [c++]
 ---
 
